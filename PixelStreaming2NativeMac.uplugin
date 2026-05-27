@@ -1,0 +1,30 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Pixel Streaming 2 Native Mac",
+	"Description": "Mac-native streamer backend that replaces Epic's broken-on-M3/M4 Mac PS2 path. Registers as 'NativeMac' streamer factory; uses VideoToolbox H264 + libwebrtc.",
+	"Category": "Streaming",
+	"CreatedBy": "Foton Labs",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"EnabledByDefault": true,
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "PixelStreaming2NativeMac",
+			"Type": "Runtime",
+			"LoadingPhase": "PreDefault",
+			"PlatformAllowList": [ "Mac" ],
+			"TargetDenyList": [ "Server" ]
+		}
+	],
+	"Plugins": [
+		{ "Name": "PixelStreaming2", "Enabled": true },
+		{ "Name": "PixelCapture", "Enabled": true }
+	]
+}

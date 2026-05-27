@@ -1,0 +1,30 @@
+# UE build artifacts
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.xcodeproj/
+*.xcworkspace/
+*.sln
+*.suo
+*.user
+
+# macOS
+.DS_Store
+._*
+
+# Editor scratch
+*.swp
+*~
+
+# Compiled objects (should not appear, but defensive)
+*.o
+*.obj
+*.dylib
+*.a

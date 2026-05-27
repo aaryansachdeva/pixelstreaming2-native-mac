@@ -1,0 +1,33 @@
+PixelStreaming2NativeMac
+========================
+
+This plugin extends and interoperates with Epic Games' PixelStreaming2 plugin
+shipped with Unreal Engine 5.7. In particular, portions of this plugin are
+patterned on, or directly reference, Epic's code:
+
+- The IPixelStreaming2StreamerFactory / IPixelStreaming2Streamer extension
+  seam this plugin registers against is Epic's designed architecture.
+- FMacInputHandler subclasses Epic's FPixelStreaming2InputHandler and
+  replicates the protocol setup + message-handler registration pattern from
+  FRTCInputHandler (PS2RTC's input handler).
+- Wire-format payload parsers (TPayload, JavaScriptKeyCodeToFKey,
+  DefaultDataProtocol) are used as-is from PS2's Internal headers.
+- SDP-handling, threading, and signalling patterns mirror Epic's PS2RTC
+  implementation in places.
+
+Epic's PixelStreaming2 plugin is © Epic Games, Inc. and governed by the
+Unreal Engine End User License Agreement:
+
+    https://www.unrealengine.com/eula
+
+This plugin is only buildable and useful inside an Unreal Engine project,
+where the UE EULA already applies to the user. The MIT license on this
+repository covers the original code contributed by Foton Labs.
+
+Epic's PixelStreamingInfrastructure (Wilbur signalling server, reference
+frontend SDKs) is separately MIT-licensed by Epic Games:
+
+    https://github.com/EpicGamesExt/PixelStreamingInfrastructure
+
+The wire protocol (SIGNALLING_VERSION 1.3.0) that this plugin speaks is the
+same one those reference implementations speak.
